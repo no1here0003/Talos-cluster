@@ -46,8 +46,8 @@ spec:
         containers:
           app:
             image:
-              repository: ghcr.io/jorenn92/maintainerr
-              tag: 2.14.0
+              repository: ghcr.io/maintainerr/maintainerr
+              tag: 3.33.0
               pullPolicy: IfNotPresent
 
             securityContext:
